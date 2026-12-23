@@ -8,7 +8,7 @@ description: "Senior Researcher, OFFIS – Institute for Information Technology.
 
 # Danila Valko
 
-<p class="degrees">Ph.D., M.Sc. in Economics · M.Sc. in Computer Science</p>
+<p class="degrees">Ph.D. · 2× M.Sc.</p>
 
 <p class="tagline">Senior Researcher, Research Software Developer · OFFIS – Institute for Information Technology, Germany</p>
 
@@ -36,7 +36,7 @@ Sustainability & Climate Change · Energy Informatics & Green Transition · Envi
 
 - **2018** M.Sc. in Computer Science (*with distinction*), South Ural State University, Russia
 - **2014** Ph.D. in Economics (*with distinction*), Russian Academy of Sciences, Institute of Economics, Russia
-- **2010** M.Sc. in Economics (*with distinction*), South Ural Institute of Management and Economics, Russia
+- **2010** M.Sc. in Economics<sup><a href="#specialist-note" id="specialist-ref">†</a></sup> (*with distinction*), South Ural Institute of Management and Economics, Russia
 
 ## Honors
 
@@ -127,6 +127,6 @@ Sustainability & Climate Change · Energy Informatics & Green Transition · Envi
 <aside class="note" markdown="1">
 
 - I am the first in my family to pursue an academic career ("first-generation academic").
-- At the time I completed my first university degree in Economics in Russia, the standard program lasted five years. I was awarded a "Specialist" degree, recognized as equivalent to a Master's degree; a separate Bachelor's degree was not awarded, as the Bachelor's stage had not yet been introduced in the Russian education system.
+- <sup id="specialist-note"><a href="#specialist-ref">†</a></sup> At the time I completed my first university degree in Economics in Russia, the standard program lasted five years. I was awarded a "Specialist" degree, recognized as equivalent to a Master's degree; a separate Bachelor's degree was not awarded, as the Bachelor's stage had not yet been introduced in the Russian education system.
 
 </aside>
