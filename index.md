@@ -8,7 +8,7 @@ description: "Senior Researcher, OFFIS – Institute for Information Technology.
 
 # Danila Valko
 
-<p class="degrees">Ph.D. · 2× M.Sc.</p>
+<p class="degrees">PhD · 3× MSc</p>
 
 <p class="tagline">Senior Researcher, Research Software Developer · OFFIS – Institute for Information Technology, Germany</p>
 
@@ -34,9 +34,10 @@ Sustainability & Climate Change · Energy Informatics & Green Transition · Envi
 
 ## Education
 
-- **2018** M.Sc. in Computer Science (*with distinction*), South Ural State University, Russia
-- **2014** Ph.D. in Economics (*with distinction*), Russian Academy of Sciences, Institute of Economics, Russia
-- **2010** M.Sc. in Economics<sup><a href="#specialist-note" id="specialist-ref">†</a></sup> (*with distinction*), South Ural Institute of Management and Economics, Russia
+- **2027** MSc in Psychology<sup><a href="#essex-note" id="essex-ref">†</a></sup> (*with distinction*), University of Essex, UK
+- **2018** MSc in Computer Science (*with distinction*), South Ural State University, Russia
+- **2014** PhD in Economics (*with distinction*), Russian Academy of Sciences, Institute of Economics, Russia
+- **2010** MSc in Economics<sup><a href="#specialist-note" id="specialist-ref">‡</a></sup> (*with distinction*), South Ural Institute of Management and Economics, Russia
 
 ## Honors
 
@@ -127,6 +128,7 @@ Sustainability & Climate Change · Energy Informatics & Green Transition · Envi
 <aside class="note" markdown="1">
 
 - I am the first in my family to pursue an academic career ("first-generation academic").
-- <sup id="specialist-note"><a href="#specialist-ref">†</a></sup> At the time I completed my first university degree in Economics in Russia, the standard program lasted five years. I was awarded a "Specialist" degree, recognized as equivalent to a Master's degree; a separate Bachelor's degree was not awarded, as the Bachelor's stage had not yet been introduced in the Russian education system.
+- <sup id="essex-note"><a href="#essex-ref">†</a></sup> Completed part-time and online through University of Essex Online, alongside full-time employment.
+- <sup id="specialist-note"><a href="#specialist-ref">‡</a></sup> At the time I completed my first university degree in Economics in Russia, the standard program lasted five years. I was awarded a "Specialist" degree, recognized as equivalent to a Master's degree; a separate Bachelor's degree was not awarded, as the Bachelor's stage had not yet been introduced in the Russian education system.
 
 </aside>
